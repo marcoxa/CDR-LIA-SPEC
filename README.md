@@ -1,5 +1,4 @@
-Common Lisp "Language Independent Arithmetic" Specification
-===========================================================
+# Common Lisp "Language Independent Arithmetic" Specification
 
 This document contains rationale and specifications for a more
 detailed description of the Common Lisp version of the "Language
